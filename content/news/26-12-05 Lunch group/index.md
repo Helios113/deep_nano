@@ -1,5 +1,5 @@
 ---
-title:  From Chemistry to Nanoelectronics. 
+title:  DeepNano end of 2026 year lunch  
 
 
 date: 2026-12-03
